@@ -1,0 +1,7 @@
+FlameGraph/
+prog_O0
+prog_O3
+/perf.data*
+/flame*.svg
+results/*.data
+results/out_*.perf

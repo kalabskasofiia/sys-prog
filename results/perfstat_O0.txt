@@ -1,0 +1,19 @@
+result = 19979977.560673
+
+ Performance counter stats for './prog_O0':
+
+                 8      context-switches                 #      3.2 cs/sec  cs_per_second
+                 0      cpu-migrations                   #      0.0 migrations/sec  migrations_per_second
+              7880      page-faults                      #   3108.9 faults/sec  page_faults_per_second
+           2534.67 msec task-clock                       #      1.0 CPUs  CPUs_utilized
+         103491597      L1-dcache-load-misses            #      1.6 %  l1d_miss_rate            (42.64%)
+           1949066      branch-misses                    #      0.2 %  branch_miss_rate         (42.75%)
+         821642212      branches                         #    324.2 M/sec  branch_frequency     (57.11%)
+        5643551055      cpu-cycles                       #      2.2 GHz  cycles_frequency       (57.27%)
+       20280302751      instructions                     #      3.6 instructions  insn_per_cycle  (57.36%)
+         143988287      stalled-cycles-frontend          #     0.03 frontend_cycles_idle        (57.25%)
+
+       2.541939370 seconds time elapsed
+
+       2.460684000 seconds user
+       0.076021000 seconds sys

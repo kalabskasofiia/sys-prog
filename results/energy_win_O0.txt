@@ -1,0 +1,1 @@
+prog_O0: runs=5  time=12,29 s  CPU idle=2,03 W  CPU under load=4,48 W  system(CPU package) energy=55,1 J  program-only=30,2 J  per run=6,03 J

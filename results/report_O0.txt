@@ -1,0 +1,20 @@
+Samples: 2K of event 'cpu/cycles/P', Event count (approx.): 5668657622
+  Children      Self  Command  Shared Object     Symbol
++   99.93%     0.00%  prog_O0  prog_O0           [.] _start
++   99.93%     0.00%  prog_O0  libc.so.6         [.] __libc_start_main
++   99.93%     0.00%  prog_O0  libc.so.6         [.] 0x0000741ff1a2a601
++   99.93%     0.00%  prog_O0  prog_O0           [.] main
++   96.46%    95.55%  prog_O0  prog_O0           [.] saxpy
++    2.26%     0.80%  prog_O0  prog_O0           [.] init
++    1.32%     0.00%  prog_O0  [unknown]         [.] 0xffffffffb32013cb
++    1.18%     0.00%  prog_O0  [unknown]         [.] 0xffffffffb30741c3
++    1.03%     0.00%  prog_O0  [unknown]         [.] 0xffffffffb20a4763
++    0.91%     0.91%  prog_O0  prog_O0           [.] sum
++    0.88%     0.00%  prog_O0  [unknown]         [.] 0xffffffffb23a17e7
++    0.82%     0.00%  prog_O0  [unknown]         [.] 0xffffffffb23a16e8
++    0.81%     0.00%  prog_O0  [unknown]         [.] 0xffffffffb3201a7f
++    0.81%     0.00%  prog_O0  [unknown]         [.] 0xffffffffb3072dfa
++    0.81%     0.00%  prog_O0  [unknown]         [.] 0xffffffffb207e133
++    0.81%     0.00%  prog_O0  [unknown]         [.] 0xffffffffb2d5b73f
++    0.77%     0.00%  prog_O0  [unknown]         [.] 0xffffffffb21e06c4
++    0.77%     0.00%  prog_O0  [unknown]         [.] 0xffffffffb21df494

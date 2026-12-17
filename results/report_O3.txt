@@ -1,0 +1,80 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 526  of event 'cpu/cycles/P'
+# Event count (approx.): 1170838364
+#
+# Overhead  Command  Shared Object     Symbol                
+# ........  .......  ................  ......................
+#
+    87.56%  prog_O3  prog_O3           [.] saxpy.constprop.0
+            |
+            ---saxpy (inlined)
+               0x7338b882a601
+               __libc_start_main
+               _start
+
+     1.07%  prog_O3  prog_O3           [.] sum
+            |
+            ---sum
+               0x7338b882a601
+               __libc_start_main
+               _start
+
+     0.92%  prog_O3  [unknown]         [k] 0xffffffffb306a0db
+            |
+            ---0xffffffffb306a0db
+               0xffffffffb23cabc6
+               0xffffffffb23cb40a
+               0xffffffffb23efc1d
+               0xffffffffb2399fa9
+               0xffffffffb23a16e8
+               0xffffffffb23a17e7
+               0xffffffffb20a4763
+               0xffffffffb30741c3
+               0xffffffffb32013cb
+               init
+               0x7338b882a601
+               __libc_start_main
+               _start
+
+     0.40%  prog_O3  prog_O3           [.] init
+     0.40%  prog_O3  [unknown]         [k] 0xffffffffb3304104
+     0.33%  prog_O3  [unknown]         [k] 0xffffffffb2117eb0
+     0.31%  prog_O3  [unknown]         [k] 0xffffffffb3074c47
+     0.28%  prog_O3  [unknown]         [k] 0xffffffffb3054bff
+     0.25%  prog_O3  [unknown]         [k] 0xffffffffb242a0d1
+     0.24%  prog_O3  [unknown]         [k] 0xffffffffb3304109
+     0.24%  prog_O3  [unknown]         [k] 0xffffffffb23a12bb
+     0.23%  prog_O3  [unknown]         [k] 0xffffffffb3074d78
+     0.23%  prog_O3  [unknown]         [k] 0xffffffffb239a0d2
+     0.20%  prog_O3  [unknown]         [k] 0xffffffffb209849e
+     0.20%  prog_O3  [unknown]         [k] 0xffffffffb21df430
+     0.20%  prog_O3  [unknown]         [k] 0xffffffffb3083f86
+     0.20%  prog_O3  [unknown]         [k] 0xffffffffb2177924
+     0.20%  prog_O3  [unknown]         [k] 0xffffffffb21779bc
+     0.20%  prog_O3  [unknown]         [k] 0xffffffffb2117de4
+     0.20%  prog_O3  [unknown]         [k] 0xffffffffb2147c40
+     0.20%  prog_O3  [unknown]         [k] 0xffffffffb20670d4
+     0.20%  prog_O3  [unknown]         [k] 0xffffffffb2d5b725
+     0.20%  prog_O3  [unknown]         [k] 0xffffffffb207e0e4
+     0.20%  prog_O3  [unknown]         [k] 0xffffffffb2378799
+     0.20%  prog_O3  [unknown]         [k] 0xffffffffb2426bc6
+     0.20%  prog_O3  [unknown]         [k] 0xffffffffb305bda0
+     0.19%  prog_O3  [unknown]         [k] 0xffffffffb2360cfc
+     0.19%  prog_O3  [unknown]         [k] 0xffffffffb239ad97
+     0.19%  prog_O3  [unknown]         [k] 0xffffffffb2427cdf
+     0.19%  prog_O3  [unknown]         [k] 0xffffffffb24281ac
+     0.19%  prog_O3  [unknown]         [k] 0xffffffffb3074c11
+     0.18%  prog_O3  [unknown]         [k] 0xffffffffb239b186
+     0.18%  prog_O3  [unknown]         [k] 0xffffffffb3074d72
+     0.18%  prog_O3  [unknown]         [k] 0xffffffffb21dea82
+     0.17%  prog_O3  [unknown]         [k] 0xffffffffb304d689
+     0.16%  prog_O3  [unknown]         [k] 0xffffffffb20a7800
+     0.16%  prog_O3  [unknown]         [k] 0xffffffffb306a0dd
+     0.14%  prog_O3  [unknown]         [k] 0xffffffffb3083791
+     0.13%  prog_O3  [unknown]         [k] 0xffffffffb23cb3fa
+     0.13%  prog_O3  [unknown]         [k] 0xffffffffb3201b43
+     0.13%  prog_O3  [unknown]         [k] 0xffffffffb2427cce

@@ -1,0 +1,9 @@
+event syntax error: 'power/energy-pkg/'
+                     \___ Bad event or PMU
+
+Unable to find PMU or event on a PMU of 'power'
+Run 'perf list' for a list of valid events
+
+ Usage: perf stat [<options>] [<command>]
+
+    -e, --event <event>   event selector. use 'perf list' to list available events

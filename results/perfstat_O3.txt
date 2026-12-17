@@ -1,0 +1,19 @@
+result = 19979977.556042
+
+ Performance counter stats for './prog_O3':
+
+                 5      context-switches                 #     12.3 cs/sec  cs_per_second
+                 0      cpu-migrations                   #      0.0 migrations/sec  migrations_per_second
+              7880      page-faults                      #  19369.8 faults/sec  page_faults_per_second
+            406.82 msec task-clock                       #      0.9 CPUs  CPUs_utilized
+         107377664      L1-dcache-load-misses            #     27.9 %  l1d_miss_rate            (42.25%)
+           1894219      branch-misses                    #      3.0 %  branch_miss_rate         (43.33%)
+          66618582      branches                         #    163.8 M/sec  branch_frequency     (58.10%)
+         903211540      cpu-cycles                       #      2.2 GHz  cycles_frequency       (58.66%)
+         396963944      instructions                     #      0.4 instructions  insn_per_cycle  (57.75%)
+          86092906      stalled-cycles-frontend          #     0.10 frontend_cycles_idle        (56.67%)
+
+       0.413688581 seconds time elapsed
+
+       0.364504000 seconds user
+       0.044060000 seconds sys
